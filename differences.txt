@@ -1,0 +1,3 @@
+Є тільки в old_version.txt:
+
+Є тільки в new_version.txt:
