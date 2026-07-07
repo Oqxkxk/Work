@@ -1,3 +1,6 @@
-from math_functions import rectangle_area
+from converter import celsius_to_fahrenheit
 
-print(rectangle_area(8, 5))
+celsius = float(input("Введіть температуру в °C: "))
+fahrenheit = celsius_to_fahrenheit(celsius)
+
+print(f"Температура у °F: {fahrenheit}")
